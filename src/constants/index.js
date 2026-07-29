@@ -29,9 +29,9 @@ const words = [
 ];
 
 const counterItems = [
-  { value: 15, suffix: "+", label: "Years of Experience" },
-  { value: 200, suffix: "+", label: "Satisfied Clients" },
-  { value: 108, suffix: "+", label: "Completed Projects" },
+  { value: 2, suffix: "+", label: "Years of Experience" },
+  { value: 5, suffix: "+", label: "Satisfied Clients" },
+  { value: 10, suffix: "+", label: "Completed Projects" },
   { value: 90, suffix: "%", label: "Client Retention Rate" },
 ];
 
@@ -248,18 +248,22 @@ const socialImgs = [
   {
     name: "insta",
     imgPath: "/images/insta.png",
+    url: "https://www.instagram.com/spiritual_gangster22?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
   },
   {
     name: "fb",
     imgPath: "/images/fb.png",
+    url: "https://web.facebook.com/profile.php?id=100089183451803",
   },
   {
     name: "x",
     imgPath: "/images/x.png",
+    url: "https://x.com/LanceLannez",
   },
   {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
+    url: "www.linkedin.com/in/kevin-kipkemoi-91bb793b1",
   },
 ];
 

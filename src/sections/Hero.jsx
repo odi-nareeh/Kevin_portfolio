@@ -51,8 +51,8 @@ const Hero = () => {
             </div>
 
             <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-              Hi, I’m Kevin, a developer and a Junior Cybersecurity Defense analyst<br></br>based in Kenya with a passion for
-              code.
+              Hi, I’m Kevin, a Business Information Technology graduate<br></br>from Dedan Kimathi University of Technology 
+              (Class of 2026).
             </p>
 
             <Button
